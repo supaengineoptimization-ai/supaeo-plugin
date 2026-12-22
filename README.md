@@ -18,7 +18,13 @@ The plugin includes twelve skills that guide your agent through complete SEO wor
 
 ## Connect
 
-Install SupaEO from your AI assistant's plugin directory or marketplace. The first time your agent uses a SupaEO tool, follow the OAuth prompt to sign in and approve the connection. There is no API key to configure.
+In Claude Code, run:
+
+```text
+/plugin install supaeo --marketplace supaengineoptimization-ai/supaeo-plugin
+```
+
+For other assistants, install SupaEO from the plugin directory or marketplace. The first time your agent uses a SupaEO tool, follow the OAuth prompt to sign in and approve the connection. There is no API key to configure.
 
 To check the connection without using credits, ask: "Use SupaEO to check my connection and list my projects."
 

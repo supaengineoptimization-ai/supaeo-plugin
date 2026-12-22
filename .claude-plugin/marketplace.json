@@ -1,0 +1,15 @@
+{
+  "name": "supaeo",
+  "description": "SupaEO plugins for AI-assisted SEO and AI visibility workflows",
+  "owner": {
+    "name": "SupaEO",
+    "email": "support@supaeo.com"
+  },
+  "plugins": [
+    {
+      "name": "supaeo",
+      "source": "./",
+      "description": "Research keywords and competitors, audit sites, track rankings and AI visibility, and use connected Search Console data from Claude."
+    }
+  ]
+}
