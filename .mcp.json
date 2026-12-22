@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "supaeo": {
+      "type": "http",
+      "url": "https://app.supaeo.com/mcp"
+    }
+  }
+}
