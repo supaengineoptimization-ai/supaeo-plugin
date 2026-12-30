@@ -24,7 +24,11 @@ In Claude Code, run:
 /plugin install supaeo --marketplace supaengineoptimization-ai/supaeo-plugin
 ```
 
-For other assistants, install SupaEO from the plugin directory or marketplace. The first time your agent uses a SupaEO tool, follow the OAuth prompt to sign in and approve the connection. There is no API key to configure.
+In the Claude desktop app, Cowork or claude.ai (paid plans), open **Customize** → **Plugins** → **Add marketplace** → **Add from a repository**, enter `https://github.com/supaengineoptimization-ai/supaeo-plugin`, and install **SupaEO**.
+
+SupaEO isn't in ChatGPT's plugin directory yet. In ChatGPT, use the [custom connection](https://supaeo.com/docs/chatgpt#custom-connection) with the server URL `https://app.supaeo.com/mcp`.
+
+The first time your agent uses a SupaEO tool, follow the OAuth prompt to sign in and approve the connection. There is no API key to configure.
 
 To check the connection without using credits, ask: "Use SupaEO to check my connection and list my projects."
 
