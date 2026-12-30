@@ -2,7 +2,18 @@
   "mcpServers": {
     "supaeo": {
       "type": "http",
-      "url": "https://app.supaeo.com/mcp"
+      "url": "https://app.supaeo.com/mcp",
+      "extensions": {
+        "com.openai": {
+          "auth": {
+            "type": "oauth",
+            "authorizationUrl": "https://app.supaeo.com/api/auth/oauth2/authorize",
+            "tokenUrl": "https://app.supaeo.com/api/auth/oauth2/token",
+            "registrationUrl": "https://app.supaeo.com/api/auth/oauth2/register",
+            "client": { "mode": "dcr" }
+          }
+        }
+      }
     }
   }
 }
